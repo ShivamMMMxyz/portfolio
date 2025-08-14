@@ -1,5 +1,5 @@
 import React from "react";
-
+import meImage from './assets/me.jpg';
 function App() {
   const skills = [
     "HTML", "CSS", "JavaScript", "MERN", "DSA in C++",
@@ -71,7 +71,7 @@ function App() {
       <section id="about" className="about">
         <h2>About Me</h2>
         <div className="about-container">
-          <img src="https://via.placeholder.com/250" alt="Shivani Kushawaha" />
+          <img src={meImage}  alt="Shivani Kushawaha" />
           <div className="about-text">
             <p>Hello! I'm Shivani Kushawaha from Prayagraj. Passionate about web development, AI/ML, IoT, and continuous learning. I enjoy building projects that solve real-world problems.</p>
           </div>
